@@ -1,0 +1,172 @@
+{
+ "name": "Grocery Insight - assistant IA",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "grocery-chat",
+    "responseMode": "responseNode",
+    "options": {
+     "allowedOrigins": "*"
+    }
+   },
+   "id": "n1",
+   "name": "Webhook",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "grocery-chat"
+  },
+  {
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "typeValidation": "strict"
+     },
+     "conditions": [
+      {
+       "id": "c1",
+       "leftValue": "={{ $json.headers['x-grocery-key'] }}",
+       "rightValue": "METTRE_LA_CLE_ICI",
+       "operator": {
+        "type": "string",
+        "operation": "equals"
+       }
+      }
+     ],
+     "combinator": "and"
+    }
+   },
+   "id": "n2",
+   "name": "Clé d'accès valide ?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    220,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "https://api.anthropic.com/v1/messages",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "anthropic-version",
+       "value": "2023-06-01"
+      },
+      {
+       "name": "content-type",
+       "value": "application/json"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 700, system: \"Tu es l'assistant Grocery Insight d'un projet BI étudiant. Tu réponds en français, en phrases courtes et simples, uniquement à partir des données ci-dessous (ventes de janvier à mai 2018, États-Unis). Si l'information n'y est pas, dis-le. Ne donne pas de chiffre inventé.\\n\\nKPI globaux : CA=4289242086.33 ; ventes=6690599 ; panier moyen=641.08 ; quantité=87003547 ; clients=98759 ; remise moyenne=0.03 ; produits=452 ; villes=96 ; employés=23.\\nCA par mois : Janvier=1030735955 (1607050 ventes) | Février=929204272 (1451366 ventes) | Mars=1032200844 (1609190 ventes) | Avril=997268564 (1556091 ventes) | Mai=299832451 (466902 ventes) (mai est incomplet).\\nCA par catégorie : Confections=551364231 | Meat=487926914 | Poultry=435821735 | Cereals=423124735 | Snails=368343745 | Produce=364516114 | Beverages=362887743 | Dairy=350749665 | Seafood=327198810 | Grain=320626835 | Shell fish=296681559\\nTop villes : Tucson=48349712 | Jackson=47920479 | Sacramento=47693357 | Fort Wayne=47241150 | Indianapolis=46920454 | Columbus=46864084 | Charlotte=46645218 | San Antonio=46625432 | Phoenix=46362614 | Yonkers=46305227 | Rochester=46264487 | Newark=46110234 | Colorado=45989492 | Greensboro=45985259 | New York=45980482\\nCA par jour de semaine : Wednesday=631888813 | Monday=631662278 | Tuesday=631067527 | Friday=599326566 | Sunday=598844644 | Saturday=598498235 | Thursday=597954023\\nTop employés : Devon Brewer=188166906 | Shelby Riddle=187582081 | Katina Marks=187437789 | Desiree Stuart=187271710 | Darnell Nielsen=187214322 | Julie Dyer=187050106 | Wendi Buckley=187039993 | Chadwick Cook=186935138 | Tonia Mc Millan=186925485 | Holly Collins=186887705\\nTop produits : Bread - Calabrese Baguette=18702821 | Shrimp - 31/40=18522357 | Puree - Passion Fruit=18521966 | Tia Maria=18497277 | Zucchini - Yellow=18368012 | Vanilla Beans=18333955 | Grenadine=18152873 | Beef - Inside Round=18140327 | Lettuce - Treviso=18127272 | Pop Shoppe Cream Soda=18026324 | Tuna - Salad Premix=18020427 | Ice Cream Bar - Oreo Cone=17973592 | Placemat - Scallop, White=17896739 | Pork - Hock And Feet Attached=17884331 | Bread - Multigrain=17841259\", messages: [{ role: 'user', content: $('Webhook').item.json.body.message }] }) }}",
+    "options": {}
+   },
+   "id": "n3",
+   "name": "Claude",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    460,
+    -80
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "id": "A_REMPLACER",
+     "name": "Anthropic API key"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ { reply: $json.content[0].text } }}",
+    "options": {
+     "responseCode": 200
+    }
+   },
+   "id": "n4",
+   "name": "Répondre",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    680,
+    -80
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ { error: 'Clé d accès invalide' } }}",
+    "options": {
+     "responseCode": 401
+    }
+   },
+   "id": "n5",
+   "name": "Refuser (401)",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    460,
+    120
+   ]
+  }
+ ],
+ "connections": {
+  "Webhook": {
+   "main": [
+    [
+     {
+      "node": "Clé d'accès valide ?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Clé d'accès valide ?": {
+   "main": [
+    [
+     {
+      "node": "Claude",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Refuser (401)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Claude": {
+   "main": [
+    [
+     {
+      "node": "Répondre",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1"
+ }
+}

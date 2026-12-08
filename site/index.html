@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grocery Insight — Tableau de bord et assistant IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lock-screen">
+  <div class="lock-card">
+    <div class="mark">G</div>
+    <h2>Grocery Insight</h2>
+    <p>Accès réservé à l'équipe du projet BI</p>
+    <input type="password" id="lock-input" placeholder="Mot de passe d'accès" autocomplete="off">
+    <button onclick="checkLockPassword()">Entrer</button>
+    <p class="lock-error" id="lock-error"></p>
+  </div>
+</div>
+
+<div id="app-content" style="display:none;">
+<header>
+  <div class="brand">
+    <div class="mark">G</div>
+    <div><h1>Grocery Insight</h1><p>Projet BI · Entrepôt de données Grocery Sales</p></div>
+  </div>
+  <nav class="tabs">
+    <button class="tab active" data-tab="dash">Tableau de bord</button>
+    <button class="tab" data-tab="prev">Prévision 6 mois</button>
+    <button class="tab" data-tab="kpi">Les KPI expliqués</button>
+    <button class="tab" data-tab="pbi">Rapport Power BI</button>
+  </nav>
+  <div class="status"><span class="dot"></span>Jan–Mai 2018 · États-Unis</div>
+</header>
+
+<main>
+  <section class="panel-main">
+    <div id="tab-dash" class="tabpane active">
+      <div class="kpis" id="kpis"></div>
+      <div class="legend"><span><i style="background:#16A34A"></i>Au-dessus de la moyenne</span><span><i style="background:#F59E0B"></i>Proche de la moyenne</span><span><i style="background:#DC2626"></i>En dessous de la moyenne</span><span><i style="background:#94A3B8"></i>Mois incomplet (9 jours)</span></div>
+      <div class="grid">
+        <div class="card wide"><h3>CA par mois <small style="font-weight:400;color:#6B7488">(couleur selon le CA par jour)</small></h3><canvas id="c-mois"></canvas></div>
+        <div class="card"><h3>CA par catégorie</h3><canvas id="c-cat"></canvas></div>
+        <div class="card"><h3>Top 10 villes</h3><canvas id="c-ville"></canvas></div>
+        <div class="card"><h3>CA par jour de la semaine</h3><canvas id="c-jour"></canvas></div>
+        <div class="card"><h3>Top 10 employés</h3><canvas id="c-emp"></canvas></div>
+        <div class="card wide"><h3>Top 10 produits</h3><canvas id="c-prod"></canvas></div>
+      </div>
+    </div>
+
+    <div id="tab-prev" class="tabpane">
+      <div class="card wide"><h3>CA mensuel : historique et prévision (juin – novembre 2018)</h3><canvas id="c-prev"></canvas></div>
+      <div class="card wide" style="margin-top:16px;min-height:0"><h3>Tableau de la prévision</h3><div id="prev-table"></div></div>
+      <div class="card wide" style="margin-top:16px;min-height:0"><h3>Méthode et fiabilité</h3><div id="prev-method" class="prev-method"></div></div>
+    </div>
+
+    <div id="tab-kpi" class="tabpane">
+      <div class="kpi-doc" id="kpi-doc"></div>
+    </div>
+
+    <div id="tab-pbi" class="tabpane">
+      <div class="pbi-wrap">
+        <iframe id="pbi-iframe" title="Rapport Power BI" allowfullscreen style="display:none;"></iframe>
+        <div class="pbi-setup" id="pbi-setup">
+          <h3>Rapport Power BI : Projet_BI_Grocery_v5</h3>
+          <a id="pbi-open" class="btn" href="#" target="_blank" rel="noopener">Ouvrir le rapport dans Power BI (nouvel onglet)</a>
+          <p>Le rapport est publié dans ton espace Power BI. Il s'ouvre dans un nouvel onglet si tu es connecté. Pour l'afficher ici, colle un lien d'incorporation (Fichier → Incorporer le rapport → Publier sur le web) ou un code <code>&lt;iframe&gt;</code>.</p>
+          <div class="row">
+            <input type="text" id="pbi-url-input" placeholder="Colle l'URL ou le <iframe> Power BI ici">
+            <button onclick="loadPowerBI()">Afficher</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="panel-chat">
+    <div class="chat-head">
+      <div class="mark small">G</div>
+      <div><h2>Assistant Grocery</h2><p id="mode-label">Mode local · sans IA</p></div>
+    </div>
+    <details class="settings">
+      <summary>Réglages de l'assistant IA</summary>
+      <label>URL du webhook n8n
+        <input type="text" id="webhook-url-input" placeholder="https://votre-instance.app.n8n.cloud/webhook/grocery-chat">
+      </label>
+      <small>Sans URL, l'assistant répond en « mode local » aux questions simples. Avec l'URL, il utilise Claude via n8n, protégé par la clé d'accès.</small>
+    </details>
+    <div class="chat-scroll" id="chat-scroll">
+      <div class="msg bot">Bonjour, je suis l'assistant Grocery Insight. Je connais les ventes de janvier à mai 2018 : 6,69 millions de ventes, 98 759 clients, 452 produits. Posez-moi une question ou choisissez une suggestion.</div>
+    </div>
+    <div class="suggestions">
+      <div class="chip" onclick="askSuggestion(this)">Quel est le chiffre d'affaires total ?</div>
+      <div class="chip" onclick="askSuggestion(this)">Quelle catégorie rapporte le plus ?</div>
+      <div class="chip" onclick="askSuggestion(this)">Quel est le meilleur mois ?</div>
+      <div class="chip" onclick="askSuggestion(this)">Prévision des 6 prochains mois</div>
+      <div class="chip" onclick="askSuggestion(this)">Top 3 des villes</div>
+    </div>
+    <div class="chat-input-row">
+      <textarea id="chat-input" rows="1" placeholder="Écrivez votre question..."></textarea>
+      <button id="send-btn" onclick="sendMessage()">↑</button>
+    </div>
+  </aside>
+</main>
+</div>
+
+<script src="chart.umd.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

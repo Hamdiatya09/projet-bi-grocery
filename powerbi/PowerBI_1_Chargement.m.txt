@@ -1,0 +1,55 @@
+// CHARGEMENT POWER BI - Projet BI Grocery
+// 1) Accueil > Transformer les données > Gérer les paramètres > Nouveau paramètre
+//    Nom : Dossier   Type : Texte   Valeur : C:\Projet\dwh\   (avec le \ final)
+// 2) Pour chaque requête ci-dessous : Nouvelle source > Requête vide > Éditeur avancé,
+//    coller le code, puis renommer la requête avec le nom indiqué.
+// 3) Fermer et appliquer.
+
+// ===== Requête : Dim_Localisation =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "dim_localisation.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Loc", Int64.Type}, {"City", type text}, {"Zipcode", type text}, {"Country", type text}, {"CountryCode", type text}}, "en-US")
+in
+    Types
+
+// ===== Requête : Dim_Customer =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "dim_customer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Customer", Int64.Type}, {"CustomerName", type text}}, "en-US")
+in
+    Types
+
+// ===== Requête : Dim_Product =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "dim_product.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Product", Int64.Type}, {"ProductName", type text}, {"CategoryName", type text}, {"Price", type number}, {"Class", type text}, {"Resistant", type text}, {"IsAllergic", type text}}, "en-US")
+in
+    Types
+
+// ===== Requête : Dim_Employee =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "dim_employee.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Employee", Int64.Type}, {"EmployeeName", type text}, {"Gender", type text}, {"HireDate", type date}}, "en-US")
+in
+    Types
+
+// ===== Requête : Dim_Date =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Date", Int64.Type}, {"Date", type date}, {"Jour", Int64.Type}, {"NomJour", type text}, {"Semaine", Int64.Type}, {"Mois", Int64.Type}, {"NomMois", type text}, {"Trimestre", Int64.Type}, {"Annee", Int64.Type}}, "en-US"),
+    Final = Table.AddColumn(Types, "JourSemaineNum", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type)
+in
+    Final
+
+// ===== Requête : Fact_Sales =====
+let
+    Source = Csv.Document(File.Contents(Dossier & "fact_sales.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"ID_Loc", Int64.Type}, {"ID_Customer", Int64.Type}, {"ID_Product", Int64.Type}, {"ID_Employee", Int64.Type}, {"ID_Date", Int64.Type}, {"Quantity", Int64.Type}, {"Discount", type number}, {"TotalPrice", type number}}, "en-US")
+in
+    Types

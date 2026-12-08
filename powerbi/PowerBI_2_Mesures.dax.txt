@@ -1,0 +1,27 @@
+// MESURES DAX - Projet BI Grocery
+// Créer une table de mesures ou les ajouter à Fact_Sales (Modélisation > Nouvelle mesure).
+// Les noms supposent le chargement des CSV avec les requêtes du fichier PowerBI_1_Chargement.
+
+CA = SUM ( Fact_Sales[TotalPrice] )
+
+Quantité = SUM ( Fact_Sales[Quantity] )
+
+Nb ventes = COUNTROWS ( Fact_Sales )
+
+Panier moyen = DIVIDE ( [CA], [Nb ventes] )
+
+CA brut = SUMX ( Fact_Sales, Fact_Sales[Quantity] * RELATED ( Dim_Product[Price] ) )
+
+Remises = [CA brut] - [CA]
+
+Taux de remise = DIVIDE ( [Remises], [CA brut] )
+
+CA mois précédent = CALCULATE ( [CA], DATEADD ( Dim_Date[Date], -1, MONTH ) )
+
+Évolution mensuelle = DIVIDE ( [CA] - [CA mois précédent], [CA mois précédent] )
+
+Quantité moyenne par vente = DIVIDE ( [Quantité], [Nb ventes] )
+
+CA avec remise = CALCULATE ( [CA], Fact_Sales[Discount] > 0 )
+
+Part CA avec remise = DIVIDE ( [CA avec remise], [CA] )

@@ -1,0 +1,453 @@
+ID_Product,ProductName,CategoryName,Price,Class,Resistant,IsAllergic
+1,Flour - Whole Wheat,Cereals,74.2988,Medium,Durable,Unknown
+2,Cookie Chocolate Chip With,Cereals,91.2329,Medium,Unknown,Unknown
+3,Onions - Cippolini,Poultry,9.1379,Medium,Weak,False
+4,"Sauce - Gravy, Au Jus, Mix",Poultry,54.3055,Medium,Durable,Unknown
+5,Artichokes - Jerusalem,Shell fish,65.4771,Low,Durable,True
+6,Wine - Magnotta - Cab Sauv,Grain,79.7184,High,Unknown,Unknown
+7,Table Cloth - 53x69 Colour,Poultry,31.837,Medium,Durable,False
+8,Halibut - Steaks,Beverages,89.8573,Medium,Unknown,True
+9,Rabbit - Whole,Produce,84.4219,Medium,Durable,Unknown
+10,Scampi Tail,Dairy,95.0957,Low,Weak,True
+11,Garbage Bags - Clear,Poultry,6.2949,Low,Durable,True
+12,Ezy Change Mophandle,Dairy,49.3356,Medium,Durable,True
+13,"Water, Tap",Produce,28.2232,Low,Durable,False
+14,Beef - Top Sirloin,Meat,3.3324,Medium,Durable,True
+15,"Spoon - Soup, Plastic",Confections,32.442,Low,Weak,True
+16,Kellogs Special K Cereal,Shell fish,54.7246,Low,Durable,True
+17,"Wine - White, Mosel Gold",Snails,43.9182,Medium,Unknown,Unknown
+18,"Lamb - Whole, Fresh",Snails,23.3966,Medium,Unknown,False
+19,Tea - Earl Grey,Cereals,22.5614,Medium,Weak,True
+20,Chocolate - Feathers,Cereals,85.9011,Low,Durable,True
+21,Kiwi,Meat,46.7252,High,Durable,Unknown
+22,Rice - Jasmine Sented,Seafood,27.8955,Medium,Weak,Unknown
+23,Crab - Imitation Flakes,Produce,79.0184,Medium,Durable,True
+24,"Beer - Alexander Kieths, Pale Ale",Cereals,89.037,Medium,Durable,True
+25,Soupcontfoam16oz 116con,Snails,80.7666,High,Durable,True
+26,Squid U5 - Thailand,Produce,33.7821,Medium,Weak,False
+27,Chocolate - Compound Coating,Confections,17.1724,Medium,Unknown,Unknown
+28,Sobe - Tropical Energy,Poultry,12.3153,High,Durable,True
+29,Spinach - Baby,Meat,33.5883,Low,Durable,True
+30,"Cheese - Brie, Triple Creme",Seafood,67.899,Low,Weak,Unknown
+31,Yeast Dry - Fermipan,Shell fish,73.9851,Medium,Durable,False
+32,Lettuce - Treviso,Cereals,96.4127,High,Durable,True
+33,Beans - Wax,Snails,45.5551,Medium,Weak,True
+34,Mustard Prepared,Seafood,43.3463,Medium,Weak,Unknown
+35,"Water - Mineral, Natural",Seafood,15.7233,Low,Durable,True
+36,Table Cloth 54x72 White,Poultry,69.2574,Low,Durable,True
+37,"Nut - Pistachio, Shelled",Meat,80.3171,Low,Unknown,False
+38,Sage - Ground,Seafood,81.6579,High,Weak,False
+39,Dried Figs,Produce,75.2059,Medium,Weak,False
+40,Cocktail Napkin Blue,Grain,8.9372,Low,Unknown,Unknown
+41,"Cup - 6oz, Foam",Meat,81.721,Medium,Unknown,True
+42,Bread - Raisin Walnut Oval,Confections,81.0488,High,Weak,False
+43,Sponge Cake Mix - Chocolate,Poultry,16.3983,High,Weak,True
+44,"Wine - White, Colubia Cresh",Meat,48.5981,High,Durable,True
+45,Beef - Ground Medium,Dairy,79.5324,Medium,Weak,True
+46,Lambcasing,Poultry,86.7915,High,Durable,False
+47,"Thyme - Lemon, Fresh",Poultry,47.1339,High,Weak,False
+48,Pecan Raisin - Tarts,Meat,60.3625,Low,Unknown,Unknown
+49,Bacardi Breezer - Tropical,Grain,61.4317,High,Durable,False
+50,Pork - Kidney,Meat,43.2864,High,Weak,True
+51,Wine - Crozes Hermitage E.,Produce,81.0134,Medium,Unknown,Unknown
+52,"Turnip - White, Organic",Confections,55.6059,Low,Durable,False
+53,Cassis,Grain,92.6279,Medium,Weak,True
+54,"Liners - Banana, Paper",Poultry,53.5592,Medium,Weak,True
+55,Cinnamon Buns Sticky,Cereals,6.6182,High,Unknown,False
+56,Chips Potato Salt Vinegar 43g,Poultry,46.4033,Low,Weak,False
+57,Sausage - Breakfast,Cereals,12.2145,Low,Unknown,True
+58,Dc Hikiage Hira Huba,Meat,20.1009,Low,Durable,Unknown
+59,Pastry - Butterscotch Baked,Snails,73.5389,High,Unknown,False
+60,"Pepper - Paprika, Hungarian",Shell fish,31.6949,Medium,Weak,Unknown
+61,Sardines,Grain,62.546,Low,Durable,False
+62,Pears - Bosc,Confections,19.5217,Medium,Unknown,Unknown
+63,Cake - Mini Cheesecake,Poultry,56.2689,Low,Weak,Unknown
+64,Vinegar - Sherry,Seafood,16.5229,Low,Unknown,True
+65,Brandy - Bar,Cereals,21.1106,High,Weak,False
+66,Pie Filling - Cherry,Meat,9.8823,Medium,Weak,False
+67,Wine - Sogrape Mateus Rose,Beverages,3.7805,Low,Unknown,True
+68,"Beets - Candy Cane, Organic",Seafood,84.8769,High,Durable,False
+69,Raspberries - Fresh,Confections,87.6092,Low,Unknown,True
+70,Squid - Tubes / Tenticles 10/20,Dairy,63.1846,Low,Weak,True
+71,Cheese - Wine,Seafood,74.4076,Low,Durable,Unknown
+72,Bar - Granola Trail Mix Fruit Nut,Dairy,62.2603,High,Durable,False
+73,Appetizer - Sausage Rolls,Produce,48.1907,Low,Weak,True
+74,Carbonated Water - Cherry,Meat,13.6241,Medium,Durable,False
+75,Chef Hat 20cm,Grain,4.18,High,Durable,Unknown
+76,Wine - Fume Blanc Fetzer,Seafood,65.6765,Low,Durable,False
+77,Potatoes - Idaho 100 Count,Poultry,11.4971,Medium,Durable,False
+78,Wine - Magnotta - Belpaese,Dairy,30.4202,Medium,Weak,Unknown
+79,"Pasta - Penne, Rigate, Dry",Produce,9.5045,High,Weak,False
+80,Wasabi Powder,Shell fish,93.9752,High,Weak,True
+81,Cookies - Assorted,Shell fish,86.6483,Medium,Unknown,Unknown
+82,Jolt Cola - Electric Blue,Beverages,56.8099,Low,Unknown,Unknown
+83,Lamb - Ground,Confections,50.8837,High,Durable,Unknown
+84,Peas - Frozen,Confections,90.3019,Medium,Durable,False
+85,Cheese - Parmesan Cubes,Meat,86.8857,High,Durable,Unknown
+86,Longos - Grilled Chicken With,Shell fish,18.3791,Low,Weak,False
+87,Wine - Pinot Noir Latour,Meat,3.7847,Low,Unknown,False
+88,Remy Red,Shell fish,91.996,Low,Durable,Unknown
+89,"Beef - Ground, Extra Lean, Fresh",Cereals,36.7281,Medium,Weak,True
+90,Flavouring - Orange,Poultry,69.32,High,Unknown,True
+91,General Purpose Trigger,Seafood,57.0429,High,Durable,True
+92,"Wine - Red, Colio Cabernet",Confections,60.2161,Low,Weak,Unknown
+93,Bandage - Fexible 1x3,Grain,8.119,Low,Durable,False
+94,V8 - Berry Blend,Poultry,43.5109,High,Weak,Unknown
+95,Beans - Kidney White,Confections,46.3913,High,Unknown,Unknown
+96,Cheese - Bocconcini,Meat,62.1993,High,Unknown,False
+97,Veal - Inside,Dairy,24.7798,Medium,Weak,True
+98,Shrimp - 31/40,Cereals,99.8755,High,Weak,False
+99,Mustard - Seed,Beverages,27.4874,Low,Weak,True
+100,"Pork - Loin, Bone - In",Poultry,69.6501,Low,Durable,Unknown
+101,"Soup - Campbells, Lentil",Dairy,83.011,Medium,Durable,Unknown
+102,"Rosemary - Primerba, Paste",Dairy,62.257,High,Unknown,False
+103,Cream Of Tartar,Meat,72.7534,Low,Unknown,Unknown
+104,Tia Maria,Beverages,98.2471,High,Unknown,False
+105,Ecolab - Mikroklene 4/4 L,Confections,68.8789,Medium,Durable,True
+106,Pickerel - Fillets,Meat,18.753,High,Weak,False
+107,Bread - French Baquette,Confections,7.4151,High,Weak,False
+108,Pasta - Orecchiette,Confections,79.0038,High,Weak,True
+109,Muffin - Zero Transfat,Confections,49.3791,Medium,Durable,False
+110,Black Currants,Poultry,40.9417,High,Durable,Unknown
+111,Scallops 60/80 Iqf,Produce,34.9061,Medium,Durable,Unknown
+112,Browning Caramel Glace,Snails,81.7943,High,Weak,Unknown
+113,Ocean Spray - Kiwi Strawberry,Meat,10.5964,Low,Unknown,False
+114,Veal - Osso Bucco,Grain,79.5638,High,Weak,True
+115,Ocean Spray - Ruby Red,Produce,45.0466,Low,Weak,False
+116,Steam Pan - Half Size Deep,Cereals,5.736,Low,Weak,True
+117,Ketchup - Tomato,Produce,68.638,High,Weak,Unknown
+118,Garbag Bags - Black,Poultry,65.967,High,Weak,Unknown
+119,Soup Campbells - Italian Wedding,Produce,29.6372,Medium,Unknown,False
+120,Water - Spring Water 500ml,Shell fish,2.7314,Medium,Durable,Unknown
+121,Muffin Batt - Blueberry Passion,Produce,6.0976,Low,Durable,Unknown
+122,Table Cloth 62x114 White,Dairy,11.7845,High,Weak,False
+123,Oil - Shortening - All - Purpose,Dairy,48.1487,Low,Unknown,Unknown
+124,Macaroons - Two Bite Choc,Dairy,18.2891,Low,Unknown,True
+125,"Nut - Chestnuts, Whole",Poultry,6.1417,Low,Weak,False
+126,Crackers - Trio,Seafood,14.1914,Low,Unknown,Unknown
+127,Island Oasis - Mango Daiquiri,Grain,54.1413,Medium,Unknown,False
+128,Coffee - Irish Cream,Shell fish,4.6797,Medium,Durable,Unknown
+129,Chicken - Soup Base,Meat,67.2329,High,Durable,True
+130,Beef Wellington,Shell fish,41.9808,Low,Unknown,False
+131,Anchovy Paste - 56 G Tube,Cereals,40.8967,Medium,Durable,False
+132,Beer - Blue,Seafood,11.6217,High,Weak,False
+133,Beef - Top Sirloin - Aaa,Produce,2.9327,Low,Weak,Unknown
+134,Wine - Toasted Head,Shell fish,39.8545,High,Weak,True
+135,Wiberg Super Cure,Snails,10.9641,Low,Durable,False
+136,Vol Au Vents,Snails,24.3913,Medium,Weak,True
+137,"Wine - White, Schroder And Schyl",Snails,84.0566,Low,Durable,False
+138,"Rum - Coconut, Malibu",Meat,52.6367,Low,Durable,Unknown
+139,Chicken - Wieners,Confections,21.423,High,Weak,False
+140,"Oregano - Dry, Rubbed",Produce,68.1326,High,Durable,Unknown
+141,Tea - Herbal Sweet Dreams,Confections,10.964,Low,Durable,True
+142,"Pork - Bacon, Double Smoked",Seafood,24.7809,Medium,Weak,True
+143,Watercress,Confections,42.6169,Medium,Unknown,True
+144,"Placemat - Scallop, White",Beverages,95.7865,Medium,Durable,False
+145,Wine - Chardonnay South,Poultry,34.4139,Low,Durable,Unknown
+146,Bananas,Meat,75.2486,High,Durable,False
+147,Cheese - Mozzarella,Beverages,49.6197,High,Unknown,False
+148,Beer - Sleemans Cream Ale,Produce,28.5553,Medium,Durable,True
+149,Zucchini - Yellow,Snails,98.4644,High,Weak,True
+150,Langers - Ruby Red Grapfruit,Poultry,40.6552,High,Durable,False
+151,"Mushrooms - Black, Dried",Meat,93.5613,High,Weak,True
+152,"Lentils - Red, Dry",Meat,58.8128,Medium,Unknown,Unknown
+153,Arizona - Green Tea,Dairy,70.2382,Low,Weak,False
+154,Ice Cream Bar - Drumstick,Dairy,24.756,Medium,Weak,True
+155,"Peas - Pigeon, Dry",Poultry,63.5524,High,Weak,False
+156,Sprouts - Alfalfa,Confections,71.2264,High,Durable,False
+157,"Juice - Cranberry, 341 Ml",Produce,14.1082,Medium,Unknown,False
+158,Apricots Fresh,Dairy,54.4643,High,Unknown,False
+159,Eggplant - Asian,Meat,92.1053,Medium,Durable,True
+160,Beef Ground Medium,Meat,54.6874,Medium,Weak,True
+161,Longos - Chicken Wings,Snails,64.6118,Low,Weak,Unknown
+162,Sauce - Demi Glace,Produce,2.7353,Medium,Weak,True
+163,Tomatoes Tear Drop,Seafood,11.7708,Low,Unknown,True
+164,Loquat,Produce,7.3982,Medium,Unknown,False
+165,Bread Crumbs - Japanese Style,Seafood,0.0449,Low,Unknown,False
+166,Tray - 16in Rnd Blk,Beverages,23.2843,High,Durable,False
+167,Knife Plastic - White,Produce,78.8615,Medium,Durable,False
+168,Milk - 2%,Seafood,70.7419,Medium,Unknown,True
+169,Water - Aquafina Vitamin,Snails,68.5996,Medium,Unknown,False
+170,Initation Crab Meat,Confections,20.6553,Medium,Durable,False
+171,Gloves - Goldtouch Disposable,Beverages,21.6794,High,Durable,False
+172,Sherry - Dry,Beverages,16.0013,High,Durable,Unknown
+173,Rosemary - Dry,Grain,44.544,Low,Durable,False
+174,Guinea Fowl,Produce,61.5047,High,Durable,True
+175,Oil - Safflower,Confections,91.7675,Low,Weak,True
+176,Smirnoff Green Apple Twist,Seafood,81.3167,High,Durable,True
+177,"Coconut - Shredded, Sweet",Cereals,69.1677,Medium,Weak,True
+178,Pernod,Snails,52.3623,High,Weak,True
+179,Yoghurt Tubes,Seafood,83.8752,Low,Durable,Unknown
+180,Chocolate - Dark,Cereals,30.8932,Low,Durable,True
+181,Phyllo Dough,Confections,64.5718,Medium,Unknown,False
+182,Campari,Poultry,25.586,Low,Weak,False
+183,Spice - Peppercorn Melange,Dairy,6.2154,High,Weak,False
+184,Hersey Shakes,Poultry,26.5776,Low,Weak,True
+185,Foam Dinner Plate,Seafood,48.4195,Low,Weak,Unknown
+186,Muffin Mix - Blueberry,Grain,82.0839,Low,Weak,False
+187,"Pepper - Black, Whole",Cereals,41.3835,Medium,Durable,False
+188,Cup - Translucent 7 Oz Clear,Grain,78.1768,High,Durable,False
+189,"Bread - Roll, Soft White Round",Beverages,76.3021,High,Unknown,False
+190,Cake - Cake Sheet Macaroon,Poultry,39.7378,Medium,Durable,True
+191,"Hickory Smoke, Liquid",Snails,10.283,High,Weak,Unknown
+192,"Wine - Magnotta, Merlot Sr Vqa",Meat,29.5923,Medium,Durable,Unknown
+193,"Veal - Inside, Choice",Produce,60.5314,Medium,Unknown,False
+194,Lettuce - Frisee,Seafood,66.7357,Medium,Unknown,False
+195,Beets - Mini Golden,Shell fish,3.5208,Medium,Durable,Unknown
+196,Longos - Grilled Salmon With Bbq,Confections,8.2286,High,Unknown,Unknown
+197,Mussels - Cultivated,Confections,13.0101,Medium,Unknown,True
+198,Lime Cordial - Roses,Confections,35.2187,Low,Durable,False
+199,Pork - Hock And Feet Attached,Snails,95.7415,Medium,Weak,Unknown
+200,Garlic - Peeled,Beverages,11.1295,Medium,Weak,False
+201,Grenadine,Grain,96.3871,Medium,Weak,True
+202,Bay Leaf,Produce,78.8778,Low,Weak,True
+203,"Chicken - Leg, Boneless",Confections,59.9557,High,Weak,Unknown
+204,Scallop - St. Jaques,Poultry,77.809,Medium,Durable,True
+205,"Turkey - Whole, Fresh",Beverages,18.9757,High,Weak,False
+206,Cocoa Butter,Cereals,77.56,Low,Unknown,Unknown
+207,Coffee - Hazelnut Cream,Snails,14.2688,Medium,Unknown,True
+208,"Mushroom - Trumpet, Dry",Beverages,8.7335,Medium,Weak,False
+209,Sugar - Fine,Cereals,32.9885,Low,Unknown,Unknown
+210,"Cheese - Brie,danish",Cereals,82.2358,High,Unknown,Unknown
+211,Wine - Prosecco Valdobiaddene,Poultry,2.0587,Low,Unknown,True
+212,Curry Paste - Madras,Shell fish,61.746,High,Weak,True
+213,Pate - Cognac,Snails,70.5891,High,Weak,True
+214,French Pastry - Mini Chocolate,Beverages,61.2121,Low,Durable,Unknown
+215,"Veal - Brisket, Provimi,bnls",Meat,90.1157,High,Weak,Unknown
+216,Scallops - 10/20,Confections,39.0257,Low,Unknown,Unknown
+217,Bread - Multigrain,Grain,96.52,Medium,Durable,True
+218,Barramundi,Grain,85.1933,High,Weak,True
+219,Assorted Desserts,Beverages,58.9787,Low,Durable,False
+220,Meldea Green Tea Liquor,Snails,17.961,Low,Weak,False
+221,Bread Crumbs - Panko,Cereals,81.9008,Low,Unknown,False
+222,"Sole - Dover, Whole, Fresh",Cereals,0.6846,High,Unknown,False
+223,Pail With Metal Handle 16l White,Confections,94.4399,Medium,Unknown,Unknown
+224,Flour - Pastry,Confections,28.8618,High,Weak,False
+225,Wine - Charddonnay Errazuriz,Cereals,10.3722,Medium,Weak,Unknown
+226,"Chestnuts - Whole,canned",Snails,92.0872,Medium,Durable,True
+227,Cheese - Taleggio D.o.p.,Beverages,55.4699,Low,Weak,False
+228,Sauce - Hollandaise,Cereals,77.8083,High,Durable,Unknown
+229,Bread - Hot Dog Buns,Poultry,57.9838,Medium,Weak,False
+230,"Wine - Cahors Ac 2000, Clos",Produce,83.5389,Medium,Weak,False
+231,Crush - Cream Soda,Beverages,68.3066,Medium,Unknown,True
+232,Quiche Assorted,Cereals,33.949,Medium,Weak,False
+233,Duck - Breast,Produce,56.6209,Low,Durable,True
+234,Tofu - Firm,Confections,72.7457,Medium,Weak,Unknown
+235,Bread - English Muffin,Seafood,34.5061,High,Durable,False
+236,Tomato - Tricolor Cherry,Confections,85.694,Low,Unknown,True
+237,Mayonnaise - Individual Pkg,Grain,65.6303,Low,Weak,False
+238,Garlic,Seafood,28.4065,Medium,Durable,False
+239,"Soup - Campbells, Cream Of",Beverages,7.6019,Medium,Weak,True
+240,Wine - Chablis 2003 Champs,Dairy,70.8596,Low,Weak,False
+241,Cheese - Cheddarsliced,Poultry,67.8151,Medium,Unknown,Unknown
+242,Thermometer Digital,Poultry,32.65,Low,Weak,False
+243,Sun - Dried Tomatoes,Seafood,45.1883,Medium,Weak,False
+244,Beef - Rib Eye Aaa,Shell fish,94.0664,Low,Unknown,True
+245,Grouper - Fresh,Confections,37.6791,Medium,Weak,Unknown
+246,Ice Cream Bar - Hageen Daz To,Poultry,48.5371,Low,Weak,False
+247,Juice - Apple Cider,Poultry,59.0033,High,Weak,False
+248,Beef - Inside Round,Meat,99.3193,Low,Unknown,Unknown
+249,Cookie Dough - Double,Snails,76.6201,Medium,Weak,True
+250,"Soup - Campbells, Beef Barley",Confections,64.4951,Low,Durable,False
+251,"Oranges - Navel, 72",Beverages,11.7087,Low,Weak,True
+252,Nantucket - Pomegranate Pear,Dairy,27.8169,Medium,Weak,Unknown
+253,Wanton Wrap,Meat,76.24,High,Unknown,Unknown
+254,"Soup - Canadian Pea, Dry Mix",Confections,77.7804,Low,Weak,True
+255,Kellogs All Bran Bars,Cereals,29.2287,Low,Weak,False
+256,Soup Knorr Chili With Beans,Seafood,95.7024,Medium,Durable,Unknown
+257,"Pasta - Detalini, White, Fresh",Produce,84.438,High,Durable,Unknown
+258,Tea - English Breakfast,Confections,31.0939,Low,Weak,Unknown
+259,Veal - Eye Of Round,Meat,67.4367,High,Unknown,True
+260,"Yogurt - Blueberry, 175 Gr",Meat,26.8886,Low,Durable,False
+261,Chinese Foods - Chicken,Poultry,22.0901,High,Durable,True
+262,Bagel - Plain,Meat,36.4605,Medium,Durable,Unknown
+263,Soupfoamcont12oz 112con,Meat,50.7497,Low,Weak,False
+264,Juice - V8 Splash,Cereals,49.4497,High,Durable,True
+265,"Mushroom - Porcini, Dry",Snails,13.9292,Medium,Weak,Unknown
+266,Clam Nectar,Meat,68.1097,High,Weak,Unknown
+267,Grapes - Red,Shell fish,5.125,Medium,Unknown,True
+268,Vanilla Beans,Poultry,97.8435,Low,Durable,False
+269,Wine - Blue Nun Qualitatswein,Produce,26.706,Medium,Durable,True
+270,Cheese Cloth No 100,Seafood,4.4216,Medium,Durable,Unknown
+271,Banana - Leaves,Beverages,73.3954,High,Unknown,True
+272,"Chocolate - Semi Sweet, Calets",Shell fish,68.1134,Low,Weak,True
+273,Bandage - Flexible Neon,Dairy,77.5913,Medium,Weak,Unknown
+274,Papayas,Shell fish,88.1192,Low,Weak,False
+275,Corn Meal,Confections,50.146,Medium,Durable,True
+276,Snapple - Iced Tea Peach,Beverages,49.2508,High,Unknown,True
+277,Sea Bass - Whole,Poultry,55.4964,Medium,Durable,Unknown
+278,Apricots - Halves,Produce,0.3735,Medium,Weak,False
+279,Beef - Texas Style Burger,Confections,91.1828,Low,Durable,True
+280,Onion Powder,Beverages,61.8352,Medium,Durable,False
+281,"Bar Mix - Pina Colada, 355 Ml",Shell fish,33.0839,High,Durable,True
+282,"Lemonade - Natural, 591 Ml",Snails,56.1506,Low,Durable,False
+283,Bread Fig And Almond,Dairy,1.1882,Low,Durable,False
+284,Beer - Rickards Red,Poultry,93.4888,Low,Weak,False
+285,Cheese - Mix,Meat,71.8302,Low,Unknown,Unknown
+286,Beef - Prime Rib Aaa,Shell fish,40.4897,Low,Durable,False
+287,Bread - Italian Roll With Herbs,Meat,57.709,Medium,Durable,True
+288,"Orange - Canned, Mandarin",Produce,78.8405,Low,Durable,True
+289,Sword Pick Asst,Snails,43.5169,Low,Durable,False
+290,Sauce - Rosee,Confections,38.8037,Low,Unknown,True
+291,"Crab - Dungeness, Whole",Shell fish,1.2559,Medium,Unknown,False
+292,Turkey - Oven Roast Breast,Grain,34.5364,Low,Unknown,False
+293,Garlic - Elephant,Produce,60.9698,Medium,Durable,Unknown
+294,Wine - Alsace Gewurztraminer,Snails,80.7133,Low,Weak,Unknown
+295,"Ice - Clear, 300 Lb For Carving",Meat,48.7695,Low,Unknown,True
+296,Wine - Valpolicella Masi,Cereals,31.3545,Low,Weak,False
+297,Hinge W Undercut,Cereals,81.9003,Low,Durable,True
+298,Pop Shoppe Cream Soda,Dairy,95.7387,Medium,Unknown,False
+299,Fuji Apples,Dairy,80.1371,Medium,Unknown,False
+300,"Beans - Kidney, Canned",Beverages,69.5694,Medium,Unknown,True
+301,Beer - Labatt Blue,Grain,43.412,Medium,Weak,Unknown
+302,"Doilies - 5, Paper",Produce,61.1598,Medium,Durable,Unknown
+303,Cod - Black Whole Fillet,Meat,72.6133,High,Unknown,False
+304,Banana Turning,Beverages,72.1984,High,Unknown,True
+305,Pastry - Cheese Baked Scones,Grain,91.0997,Medium,Weak,True
+306,"Pepper - White, Ground",Dairy,43.5953,Low,Durable,True
+307,Foam Cup 6 Oz,Confections,50.2256,High,Durable,Unknown
+308,Tea - Decaf Lipton,Seafood,88.1209,High,Durable,Unknown
+309,Muffin Batt - Choc Chk,Produce,27.6344,Medium,Durable,True
+310,Coffee - Dark Roast,Poultry,79.978,Low,Weak,False
+311,Wonton Wrappers,Poultry,40.206,High,Weak,Unknown
+312,Salmon - Sockeye Raw,Confections,84.0645,Low,Weak,True
+313,Veal - Slab Bacon,Produce,39.9111,High,Unknown,Unknown
+314,Salmon Steak - Cohoe 8 Oz,Shell fish,5.6015,Medium,Unknown,True
+315,Wine - Gato Negro Cabernet,Seafood,93.8047,Medium,Unknown,True
+316,Cheese - Victor Et Berthold,Produce,65.9395,High,Weak,False
+317,Water - Green Tea Refresher,Cereals,35.2723,Low,Weak,False
+318,Ecolab - Solid Fusion,Snails,57.261,High,Unknown,Unknown
+319,Towels - Paper / Kraft,Meat,77.6195,High,Unknown,Unknown
+320,Yogurt - French Vanilla,Poultry,73.4396,Low,Unknown,Unknown
+321,"Potatoes - Instant, Mashed",Confections,10.4007,Medium,Durable,Unknown
+322,Onions - Vidalia,Shell fish,26.2846,Medium,Unknown,Unknown
+323,Extract - Lemon,Snails,54.3266,High,Weak,False
+324,Apricots - Dried,Snails,87.9023,Low,Durable,True
+325,Halibut - Fletches,Beverages,3.1657,Low,Unknown,True
+326,Appetizer - Mushroom Tart,Poultry,38.859,High,Unknown,False
+327,"Appetizer - Mini Egg Roll, Shrimp",Shell fish,7.1436,Medium,Unknown,False
+328,Tuna - Salad Premix,Seafood,96.8781,Medium,Durable,True
+329,"Pork - Loin, Center Cut",Seafood,39.3496,High,Weak,True
+330,Olives - Kalamata,Snails,18.7914,Medium,Unknown,False
+331,Cookies Cereal Nut,Cereals,67.3505,High,Durable,Unknown
+332,Bouq All Italian - Primerba,Beverages,59.7578,Low,Unknown,False
+333,Cheese - Cottage Cheese,Meat,20.2364,High,Weak,False
+334,Ecolab - Lime - A - Way 4/4 L,Meat,21.6133,High,Weak,True
+335,"Oil - Shortening,liqud, Fry",Poultry,18.4231,Low,Weak,Unknown
+336,Broom - Corn,Shell fish,71.9241,Low,Durable,True
+337,Bread - Rye,Cereals,83.5373,Low,Durable,True
+338,Cheese - Camembert,Produce,28.9899,Low,Durable,Unknown
+339,Beef - Striploin Aa,Shell fish,2.389,Medium,Weak,Unknown
+340,Veal - Sweetbread,Cereals,28.2349,High,Durable,True
+341,"Bread - Roll, Canadian Dinner",Confections,90.2641,Low,Weak,True
+342,Mangoes,Confections,69.5881,Medium,Unknown,False
+343,Otomegusa Dashi Konbu,Confections,51.2061,High,Durable,False
+344,Sausage - Liver,Shell fish,63.5389,Low,Unknown,False
+345,Bread - Calabrese Baguette,Dairy,98.5978,Medium,Durable,False
+346,Cheese - Parmesan Grated,Confections,17.1914,Low,Unknown,True
+347,Pail For Lid 1537,Grain,94.6253,Low,Unknown,True
+348,Pasta - Cheese / Spinach Bauletti,Snails,55.3683,Low,Durable,True
+349,Puree - Mocha,Dairy,86.9086,Medium,Unknown,True
+350,Isomalt,Grain,82.83,Low,Unknown,True
+351,Hot Chocolate - Individual,Confections,96.0823,High,Durable,Unknown
+352,"Beef - Tenderlion, Center Cut",Dairy,24.6393,Low,Unknown,False
+353,Milk Powder,Grain,18.1191,Medium,Weak,True
+354,Crackers Cheez It,Meat,6.6975,Medium,Unknown,False
+355,Olives - Stuffed,Beverages,59.1687,Low,Durable,False
+356,Dc - Frozen Momji,Seafood,17.1274,High,Durable,Unknown
+357,Tilapia - Fillets,Shell fish,6.8332,Medium,Durable,False
+358,"Cheese - Boursin, Garlic / Herbs",Poultry,84.7111,Medium,Unknown,True
+359,Rice - Long Grain,Produce,69.0327,High,Durable,True
+360,Wine - Hardys Bankside Shiraz,Snails,52.2407,Medium,Durable,True
+361,Coffee Decaf Colombian,Shell fish,36.4516,Medium,Weak,True
+362,Cumin - Whole,Meat,53.3476,Medium,Durable,Unknown
+363,Cornflakes,Produce,48.7712,High,Unknown,True
+364,Cattail Hearts,Confections,8.8429,High,Unknown,Unknown
+365,"Wine - Red, Harrow Estates, Cab",Meat,12.6274,Medium,Weak,True
+366,Tahini Paste,Dairy,80.4483,High,Unknown,False
+367,Bread - Italian Corn Meal Poly,Beverages,63.8281,Medium,Unknown,True
+368,Flour - Teff,Dairy,18.2978,Low,Unknown,False
+369,Rambutan,Beverages,87.1785,Medium,Unknown,True
+370,Muffin - Carrot Individual Wrap,Dairy,21.8806,Low,Weak,True
+371,Creme De Banane - Marie,Grain,82.4022,High,Durable,Unknown
+372,Wine - Two Oceans Cabernet,Cereals,6.2824,Low,Unknown,True
+373,Beef - Montreal Smoked Brisket,Poultry,54.8719,Medium,Durable,False
+374,Jagermeister,Beverages,49.3846,Low,Durable,False
+375,Snapple Lemon Tea,Grain,83.1755,High,Unknown,True
+376,Pasta - Angel Hair,Produce,40.8126,High,Durable,True
+377,"Wine - Red, Cooking",Confections,75.0785,Medium,Durable,False
+378,Bread Foccacia Whole,Poultry,90.7877,High,Durable,False
+379,Smoked Paprika,Meat,89.3046,High,Unknown,False
+380,Wine - White Cab Sauv.on,Dairy,85.9743,High,Unknown,True
+381,Vaccum Bag 10x13,Confections,44.2337,High,Unknown,Unknown
+382,Soup - Campbells Bean Medley,Dairy,51.7754,Medium,Weak,Unknown
+383,Cake - Box Window 10x10x2.5,Shell fish,9.9694,High,Weak,Unknown
+384,Fond - Neutral,Snails,56.5197,High,Unknown,True
+385,"Pork - Back, Short Cut, Boneless",Snails,22.7091,High,Durable,False
+386,Sprouts - Baby Pea Tendrils,Snails,42.7112,Medium,Weak,False
+387,Fondant - Icing,Poultry,41.6386,High,Durable,False
+388,Table Cloth 120 Round White,Confections,13.5389,Medium,Durable,True
+389,Pomello,Cereals,62.4447,Medium,Unknown,Unknown
+390,"Seedlings - Mix, Organic",Cereals,1.2956,Low,Unknown,False
+391,Bread - Bistro White,Confections,65.0908,Medium,Unknown,True
+392,Puree - Passion Fruit,Beverages,98.8263,High,Unknown,True
+393,Olive - Spread Tapenade,Confections,59.9572,Low,Unknown,Unknown
+394,Rum - Mount Gay Eclipes,Cereals,50.1484,High,Durable,True
+395,Juice - Lime,Confections,91.7833,Low,Weak,True
+396,Tea - Jasmin Green,Seafood,36.9165,High,Durable,False
+397,Juice - Happy Planet,Confections,20.8169,Medium,Weak,False
+398,Wine - Wyndham Estate Bin 777,Produce,42.3632,High,Weak,True
+399,Berry Brulee,Seafood,50.9114,Medium,Unknown,True
+400,Carbonated Water - Blackcherry,Confections,18.1495,High,Durable,True
+401,"Tart Shells - Sweet, 4",Grain,53.3634,High,Unknown,Unknown
+402,Butter - Unsalted,Beverages,76.3275,High,Durable,Unknown
+403,Liners - Baking Cups,Beverages,68.1898,Medium,Unknown,Unknown
+404,Pants Custom Dry Clean,Confections,65.028,Medium,Durable,False
+405,Pastry - Raisin Muffin - Mini,Produce,0.4278,Medium,Durable,True
+406,"Shrimp - Baby, Warm Water",Poultry,89.7999,High,Durable,False
+407,"Pepsi - Diet, 355 Ml",Meat,69.7674,High,Weak,False
+408,Blueberries,Dairy,68.7346,Low,Unknown,False
+409,Skirt - 29 Foot,Produce,23.522,Medium,Durable,Unknown
+410,Fenngreek Seed,Seafood,18.356,Low,Unknown,Unknown
+411,Durian Fruit,Seafood,42.0489,Low,Unknown,True
+412,Lettuce - California Mix,Beverages,16.0456,High,Weak,True
+413,Ice Cream Bar - Oreo Cone,Cereals,95.4065,High,Durable,False
+414,Sauerkraut,Meat,83.0585,Low,Durable,Unknown
+415,Mussels - Frozen,Snails,8.0069,High,Durable,False
+416,Baking Powder,Snails,84.6763,Low,Weak,True
+417,"Lamb - Pieces, Diced",Beverages,43.3781,Medium,Unknown,Unknown
+418,Truffle Cups - Brown,Shell fish,92.2516,Low,Unknown,True
+419,Pork - Belly Fresh,Cereals,86.1338,Low,Weak,True
+420,Whmis - Spray Bottle Trigger,Poultry,69.9163,High,Weak,True
+421,Soup V8 Roasted Red Pepper,Seafood,38.8096,High,Durable,False
+422,"Garlic - Primerba, Paste",Beverages,50.2892,High,Weak,Unknown
+423,"Fish - Scallops, Cold Smoked",Shell fish,55.8531,Medium,Unknown,Unknown
+424,Vinegar - Tarragon,Cereals,85.8828,Medium,Unknown,False
+425,Wine - Redchard Merritt,Dairy,56.7898,Medium,Weak,Unknown
+426,Scallops - Live In Shell,Cereals,83.5759,Low,Unknown,Unknown
+427,Wine - Vineland Estate Semi - Dry,Cereals,46.3252,High,Durable,False
+428,Wine - Ruffino Chianti,Meat,4.7235,Medium,Unknown,True
+429,Beef - Short Loin,Dairy,57.6013,High,Weak,False
+430,Milk - 1%,Shell fish,46.2589,Low,Durable,False
+431,Muffin Chocolate Individual Wrap,Snails,19.9957,Medium,Weak,False
+432,Beer - Original Organic Lager,Shell fish,32.7153,High,Unknown,False
+433,"Beans - Kidney, Red Dry",Cereals,39.8762,Low,Durable,False
+434,Cookie - Dough Variety,Meat,71.1551,Low,Weak,True
+435,"Salsify, Organic",Grain,32.6109,High,Durable,True
+436,Table Cloth 81x81 White,Meat,67.9063,High,Unknown,False
+437,Chips Potato All Dressed - 43g,Snails,83.5856,High,Durable,Unknown
+438,Juice - Orange,Shell fish,44.9415,Low,Durable,Unknown
+439,"Beef - Chuck, Boneless",Produce,56.0919,Medium,Unknown,False
+440,Pork - Inside,Confections,32.9092,Low,Unknown,Unknown
+441,Blackberries,Cereals,72.9439,Medium,Weak,Unknown
+442,Wine - Ej Gallo Sierra Valley,Seafood,72.9041,Medium,Unknown,Unknown
+443,Lettuce - Spring Mix,Shell fish,90.0169,Low,Unknown,False
+444,Cheese - Cambozola,Grain,44.0886,Low,Durable,Unknown
+445,Pastry - Choclate Baked,Grain,59.2467,High,Weak,Unknown
+446,Sunflower Seed Raw,Meat,49.0452,High,Unknown,Unknown
+447,"Salmon - Atlantic, Skin On",Cereals,3.4198,High,Unknown,True
+448,Gatorade - Xfactor Berry,Beverages,76.8988,Low,Unknown,False
+449,Nantuket Peach Orange,Dairy,42.1414,Low,Unknown,False
+450,Wine - Vidal Icewine Magnotta,Cereals,7.107,Low,Unknown,Unknown
+451,Soup - Campbells Tomato Ravioli,Confections,93.5384,Low,Durable,False
+452,Napkin White - Starched,Produce,28.5653,Low,Durable,Unknown

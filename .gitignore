@@ -1,0 +1,3 @@
+# Gros fichiers : à régénérer avec etl/etl_grocery.py
+data/fact_sales_part2_7.csv
+*.log
